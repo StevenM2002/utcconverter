@@ -6,6 +6,10 @@ This repository serves as a hosting platform and CDN for the UTC Converter appli
 
 A macOS menu bar application that provides bidirectional UTC time conversion with support for multiple timezones and flexible timestamp parsing.
 
+### Installation
+
+Download the latest version from the [Releases](https://github.com/stevenmai/utcconverter/releases) page.
+
 ### Features
 
 - **Live UTC Clock**: Always displays current UTC time in your menu bar
